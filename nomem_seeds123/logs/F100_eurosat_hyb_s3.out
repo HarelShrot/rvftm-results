@@ -1,0 +1,1 @@
+{'tag': 'F100_eurosat_hyb_s3', 'cfg': 'c100', 'seed': 3, 'epochs': 100, 'wall_s': 188.1, 'best_val': '0.76852', 'epoch': '97', 'test_at_best_val': '0.75963', 'literals': '28701', 'train_s_to_epoch': '175.08', 'best_test_any_epoch': '0.76667', 'd': '10848'}

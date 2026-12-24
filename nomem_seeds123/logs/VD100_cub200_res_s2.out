@@ -1,0 +1,1 @@
+{'tag': 'VD100_cub200_res_s2', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 2, 'epochs': 100, 'best_val': 0.03175, 'epoch': 81, 'test_at_best_val': 0.02037, 'test_macroF1': 0.01792, 'train_s_to_epoch': 534.7, 'literals': 2389329, 'd': 4704, 'platform': 'CPU'}

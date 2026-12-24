@@ -1,0 +1,1 @@
+{'tag': 'C100_malaria_res_s1', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 1, 'epochs': 100, 'best_val': 0.8294, 'epoch': 13, 'test_at_best_val': 0.81985, 'test_macroF1': 0.81972, 'train_s_to_epoch': 1052.4, 'literals': 22639, 'd': 4704, 'platform': 'CPU'}

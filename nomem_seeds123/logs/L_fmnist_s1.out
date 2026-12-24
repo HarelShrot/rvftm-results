@@ -1,0 +1,23 @@
+{'tag': 'L_fmnist_s1', 'readout': 'ridge_states', 'param': 1, 'val_acc': 0.8835, 'test_acc': 0.8765, 'test_macroF1': 0.87493, 'fit_s': 1.4, 'd': 1152}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=8.98269e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_fmnist_s1', 'readout': 'ridge_bits', 'param': 0.1, 'val_acc': 0.88183, 'test_acc': 0.8756, 'test_macroF1': 0.87424, 'fit_s': 8.6, 'd': 3456}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+{'tag': 'L_fmnist_s1', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.89517, 'test_acc': 0.8848, 'test_macroF1': 0.88438, 'fit_s': 150.4, 'd': 3456}
+{'tag': 'L_fmnist_s1', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.8835, 'test_acc': 0.8766, 'test_macroF1': 0.87503, 'fit_s': 1.1, 'd': 1152, 'converged': 1}
+{'tag': 'L_fmnist_s1', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.87867, 'test_acc': 0.878, 'test_macroF1': 0.87692, 'fit_s': 66.1, 'd': 3456, 'converged': 1}

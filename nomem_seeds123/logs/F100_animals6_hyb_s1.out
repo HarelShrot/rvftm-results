@@ -1,0 +1,1 @@
+{'tag': 'F100_animals6_hyb_s1', 'cfg': 'c100', 'seed': 1, 'epochs': 100, 'wall_s': 148.0, 'best_val': '0.63460', 'epoch': '63', 'test_at_best_val': '0.63252', 'literals': '16207', 'train_s_to_epoch': '98.67', 'best_test_any_epoch': '0.64282', 'd': '10848'}

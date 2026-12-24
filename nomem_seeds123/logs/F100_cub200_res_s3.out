@@ -1,0 +1,1 @@
+{'tag': 'F100_cub200_res_s3', 'cfg': 'c100', 'seed': 3, 'epochs': 100, 'wall_s': 459.9, 'best_val': '0.04274', 'epoch': '35', 'test_at_best_val': '0.04890', 'literals': '817711', 'train_s_to_epoch': '221.58', 'best_test_any_epoch': '0.05297', 'd': '4704'}

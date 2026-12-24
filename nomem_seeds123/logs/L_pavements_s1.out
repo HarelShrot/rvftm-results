@@ -1,0 +1,21 @@
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=4.48488e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=3.03642e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_pavements_s1', 'readout': 'ridge_states', 'param': 100, 'val_acc': 0.47, 'test_acc': 0.452, 'test_macroF1': 0.42382, 'fit_s': 0.2, 'd': 1568}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:253: LinAlgWarning: Ill-conditioned matrix (rcond=1.09221e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+{'tag': 'L_pavements_s1', 'readout': 'ridge_bits', 'param': 1000, 'val_acc': 0.53, 'test_acc': 0.491, 'test_macroF1': 0.47088, 'fit_s': 1.0, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+{'tag': 'L_pavements_s1', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.525, 'test_acc': 0.505, 'test_macroF1': 0.49693, 'fit_s': 13.9, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=1.68362e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_pavements_s1', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.41, 'test_acc': 0.405, 'test_macroF1': 0.40109, 'fit_s': 0.2, 'd': 1568, 'converged': 1}
+{'tag': 'L_pavements_s1', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.495, 'test_acc': 0.479, 'test_macroF1': 0.45735, 'fit_s': 8.0, 'd': 4704, 'converged': 1}

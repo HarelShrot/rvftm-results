@@ -1,0 +1,1 @@
+{'tag': 'C100_gtsrb_res_s3', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.98276, 'epoch': 97, 'test_at_best_val': 0.85638, 'test_macroF1': 0.76021, 'train_s_to_epoch': 4198.8, 'literals': 28251, 'd': 4704, 'platform': 'CPU'}

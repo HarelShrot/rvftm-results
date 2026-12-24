@@ -1,0 +1,1 @@
+{'tag': 'C100_mtile_res_s1', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 1, 'epochs': 100, 'best_val': 0.94393, 'epoch': 62, 'test_at_best_val': 0.97378, 'test_macroF1': 0.95635, 'train_s_to_epoch': 90.3, 'literals': 26877, 'd': 4704, 'platform': 'CPU'}

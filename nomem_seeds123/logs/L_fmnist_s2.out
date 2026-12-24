@@ -1,0 +1,21 @@
+{'tag': 'L_fmnist_s2', 'readout': 'ridge_states', 'param': 0.1, 'val_acc': 0.87917, 'test_acc': 0.8754, 'test_macroF1': 0.87402, 'fit_s': 1.2, 'd': 1152}
+{'tag': 'L_fmnist_s2', 'readout': 'ridge_bits', 'param': 10, 'val_acc': 0.88483, 'test_acc': 0.8788, 'test_macroF1': 0.87765, 'fit_s': 8.1, 'd': 3456}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+{'tag': 'L_fmnist_s2', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.89617, 'test_acc': 0.8916, 'test_macroF1': 0.89118, 'fit_s': 168.3, 'd': 3456}
+{'tag': 'L_fmnist_s2', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.87917, 'test_acc': 0.8753, 'test_macroF1': 0.87392, 'fit_s': 1.2, 'd': 1152, 'converged': 1}
+{'tag': 'L_fmnist_s2', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.88167, 'test_acc': 0.8815, 'test_macroF1': 0.88061, 'fit_s': 79.6, 'd': 3456, 'converged': 1}

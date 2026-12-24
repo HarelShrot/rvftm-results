@@ -1,0 +1,1 @@
+{'tag': 'C100_crack_res_s3', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.98125, 'epoch': 100, 'test_at_best_val': 0.976, 'test_macroF1': 0.976, 'train_s_to_epoch': 1492.3, 'literals': 16648, 'd': 4704, 'platform': 'CPU'}

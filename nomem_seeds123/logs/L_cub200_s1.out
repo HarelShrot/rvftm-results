@@ -1,0 +1,5 @@
+{'tag': 'L_cub200_s1', 'readout': 'ridge_states', 'param': 100, 'val_acc': 0.05861, 'test_acc': 0.06112, 'test_macroF1': 0.05509, 'fit_s': 0.4, 'd': 1568}
+{'tag': 'L_cub200_s1', 'readout': 'ridge_bits', 'param': 1000, 'val_acc': 0.04151, 'test_acc': 0.05542, 'test_macroF1': 0.05005, 'fit_s': 2.7, 'd': 4704}
+{'tag': 'L_cub200_s1', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.05495, 'test_acc': 0.06194, 'test_macroF1': 0.05833, 'fit_s': 54.7, 'd': 4704}
+{'tag': 'L_cub200_s1', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.04762, 'test_acc': 0.04564, 'test_macroF1': 0.04029, 'fit_s': 0.3, 'd': 1568, 'converged': 1}
+{'tag': 'L_cub200_s1', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.04151, 'test_acc': 0.05623, 'test_macroF1': 0.0435, 'fit_s': 43.3, 'd': 4704, 'converged': 1}

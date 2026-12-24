@@ -1,0 +1,1 @@
+{'tag': 'V100_signdigits_res_s2', 'model': 'vanilla', 'clauses': 100, 'T': 25, 's': 10.0, 'seed': 2, 'epochs': 100, 'best_val': 0.71515, 'epoch': 30, 'test_at_best_val': 0.68949, 'test_macroF1': 0.69042, 'train_s_to_epoch': 14.1, 'literals': 27634, 'd': 4704, 'platform': 'CPU'}

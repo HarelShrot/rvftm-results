@@ -1,0 +1,1 @@
+{'tag': 'F100_fruits360_hyb_s2', 'cfg': 'c100', 'seed': 2, 'epochs': 100, 'wall_s': 1429.3, 'best_val': '1.00000', 'epoch': '4', 'test_at_best_val': '0.93380', 'literals': '1018775', 'train_s_to_epoch': '230.39', 'best_test_any_epoch': '0.96011', 'd': '10848'}

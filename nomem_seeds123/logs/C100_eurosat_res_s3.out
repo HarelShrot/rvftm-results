@@ -1,0 +1,1 @@
+{'tag': 'C100_eurosat_res_s3', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.67824, 'epoch': 19, 'test_at_best_val': 0.67722, 'test_macroF1': 0.67002, 'train_s_to_epoch': 1467.0, 'literals': 32019, 'd': 4704, 'platform': 'CPU'}

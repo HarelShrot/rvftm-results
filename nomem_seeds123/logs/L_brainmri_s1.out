@@ -1,0 +1,11 @@
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=1.41959e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_brainmri_s1', 'readout': 'ridge_states', 'param': 10, 'val_acc': 0.90368, 'test_acc': 0.9016, 'test_macroF1': 0.8955, 'fit_s': 0.2, 'd': 1568}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=2.04225e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_brainmri_s1', 'readout': 'ridge_bits', 'param': 100, 'val_acc': 0.91068, 'test_acc': 0.91762, 'test_macroF1': 0.91107, 'fit_s': 1.8, 'd': 4704}
+{'tag': 'L_brainmri_s1', 'readout': 'logreg_bits', 'param': 0.1, 'val_acc': 0.9317, 'test_acc': 0.92677, 'test_macroF1': 0.92144, 'fit_s': 8.1, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=9.3111e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_brainmri_s1', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.89317, 'test_acc': 0.91762, 'test_macroF1': 0.91309, 'fit_s': 0.2, 'd': 1568, 'converged': 1}
+{'tag': 'L_brainmri_s1', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.88091, 'test_acc': 0.83295, 'test_macroF1': 0.82198, 'fit_s': 9.2, 'd': 4704, 'converged': 1}

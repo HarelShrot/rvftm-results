@@ -1,0 +1,1 @@
+{'tag': 'VD100_animals6_res_s1', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 1, 'epochs': 100, 'best_val': 0.48993, 'epoch': 89, 'test_at_best_val': 0.471, 'test_macroF1': 0.4377, 'train_s_to_epoch': 757.2, 'literals': 37487, 'd': 4704, 'platform': 'CPU'}

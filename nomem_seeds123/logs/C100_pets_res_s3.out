@@ -1,0 +1,1 @@
+{'tag': 'C100_pets_res_s3', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.15736, 'epoch': 88, 'test_at_best_val': 0.11713, 'test_macroF1': 0.11287, 'train_s_to_epoch': 1858.0, 'literals': 22776, 'd': 4704, 'platform': 'CPU'}

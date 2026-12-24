@@ -1,0 +1,1 @@
+{'tag': 'VD100_crack_res_s3', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.93312, 'epoch': 99, 'test_at_best_val': 0.92612, 'test_macroF1': 0.92604, 'train_s_to_epoch': 1220.6, 'literals': 44880, 'd': 4704, 'platform': 'CPU'}

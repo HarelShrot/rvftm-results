@@ -1,0 +1,1 @@
+{'tag': 'F100_pavements_hyb_s3', 'cfg': 'c100', 'seed': 3, 'epochs': 100, 'wall_s': 47.9, 'best_val': '0.67500', 'epoch': '42', 'test_at_best_val': '0.61000', 'literals': '28282', 'train_s_to_epoch': '28.75', 'best_test_any_epoch': '0.62200', 'd': '10848'}

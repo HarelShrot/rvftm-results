@@ -1,0 +1,1 @@
+{'tag': 'VD100_mtile_res_s1', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 1, 'epochs': 100, 'best_val': 0.74766, 'epoch': 42, 'test_at_best_val': 0.7603, 'test_macroF1': 0.61171, 'train_s_to_epoch': 23.7, 'literals': 75765, 'd': 4704, 'platform': 'CPU'}

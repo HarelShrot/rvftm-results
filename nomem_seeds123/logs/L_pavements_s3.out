@@ -1,0 +1,13 @@
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=5.8996e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=3.20825e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_pavements_s3', 'readout': 'ridge_states', 'param': 10, 'val_acc': 0.46, 'test_acc': 0.443, 'test_macroF1': 0.4252, 'fit_s': 0.2, 'd': 1568}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:253: LinAlgWarning: Ill-conditioned matrix (rcond=1.64508e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+{'tag': 'L_pavements_s3', 'readout': 'ridge_bits', 'param': 1000, 'val_acc': 0.555, 'test_acc': 0.484, 'test_macroF1': 0.46806, 'fit_s': 1.1, 'd': 4704}
+{'tag': 'L_pavements_s3', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.56, 'test_acc': 0.512, 'test_macroF1': 0.50514, 'fit_s': 13.3, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=3.13485e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_pavements_s3', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.3975, 'test_acc': 0.373, 'test_macroF1': 0.36809, 'fit_s': 0.2, 'd': 1568, 'converged': 1}
+{'tag': 'L_pavements_s3', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.535, 'test_acc': 0.476, 'test_macroF1': 0.45688, 'fit_s': 9.0, 'd': 4704, 'converged': 1}

@@ -1,0 +1,1 @@
+{'tag': 'C100_weather_res_s2', 'model': 'coalesced', 'clauses': 2000, 'T': 2000, 's': 10.0, 'seed': 2, 'epochs': 100, 'best_val': 0.9, 'epoch': 35, 'test_at_best_val': 0.88393, 'test_macroF1': 0.87076, 'train_s_to_epoch': 46.1, 'literals': 27944, 'd': 4704, 'platform': 'CPU'}

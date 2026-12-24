@@ -1,0 +1,1 @@
+{'tag': 'VD100_eurosat_res_s3', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.55417, 'epoch': 93, 'test_at_best_val': 0.55519, 'test_macroF1': 0.5545, 'train_s_to_epoch': 1212.5, 'literals': 218647, 'd': 4704, 'platform': 'CPU'}

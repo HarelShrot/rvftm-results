@@ -1,0 +1,1 @@
+{'tag': 'F100_crack_hyb_s2', 'cfg': 'c100', 'seed': 2, 'epochs': 100, 'wall_s': 38.3, 'best_val': '0.98625', 'epoch': '31', 'test_at_best_val': '0.98525', 'literals': '8160', 'train_s_to_epoch': '12.76', 'best_test_any_epoch': '0.98675', 'd': '10848'}

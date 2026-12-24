@@ -1,0 +1,29 @@
+{'tag': 'L_intel6_s2', 'readout': 'ridge_states', 'param': 100, 'val_acc': 0.61796, 'test_acc': 0.62167, 'test_macroF1': 0.61329, 'fit_s': 0.6, 'd': 1568}
+{'tag': 'L_intel6_s2', 'readout': 'ridge_bits', 'param': 1000, 'val_acc': 0.62865, 'test_acc': 0.635, 'test_macroF1': 0.62948, 'fit_s': 3.7, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+{'tag': 'L_intel6_s2', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.62865, 'test_acc': 0.63833, 'test_macroF1': 0.63589, 'fit_s': 59.9, 'd': 4704}
+{'tag': 'L_intel6_s2', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.60798, 'test_acc': 0.614, 'test_macroF1': 0.60719, 'fit_s': 0.5, 'd': 1568, 'converged': 1}
+{'tag': 'L_intel6_s2', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.65431, 'test_acc': 0.64067, 'test_macroF1': 0.63555, 'fit_s': 41.5, 'd': 4704, 'converged': 0}

@@ -1,0 +1,1 @@
+{'tag': 'V100_facemask_res_s3', 'model': 'vanilla', 'clauses': 100, 'T': 25, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.87768, 'epoch': 22, 'test_at_best_val': 0.88631, 'test_macroF1': 0.88518, 'train_s_to_epoch': 14.4, 'literals': 6470, 'd': 4704, 'platform': 'CPU'}

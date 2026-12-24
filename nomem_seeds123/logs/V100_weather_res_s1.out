@@ -1,0 +1,1 @@
+{'tag': 'V100_weather_res_s1', 'model': 'vanilla', 'clauses': 100, 'T': 25, 's': 10.0, 'seed': 1, 'epochs': 100, 'best_val': 0.84444, 'epoch': 17, 'test_at_best_val': 0.76786, 'test_macroF1': 0.74158, 'train_s_to_epoch': 3.8, 'literals': 15102, 'd': 4704, 'platform': 'CPU'}

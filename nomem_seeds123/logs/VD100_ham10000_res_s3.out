@@ -1,0 +1,1 @@
+{'tag': 'VD100_ham10000_res_s3', 'model': 'vanilla', 'clauses': 200, 'T': 50, 's': 10.0, 'seed': 3, 'epochs': 100, 'best_val': 0.6325, 'epoch': 87, 'test_at_best_val': 0.60761, 'test_macroF1': 0.28083, 'train_s_to_epoch': 153.4, 'literals': 76562, 'd': 4704, 'platform': 'CPU'}

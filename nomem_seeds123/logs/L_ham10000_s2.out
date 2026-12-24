@@ -1,0 +1,11 @@
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=1.17828e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=4.96119e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_ham10000_s2', 'readout': 'ridge_states', 'param': 10, 'val_acc': 0.7175, 'test_acc': 0.71471, 'test_macroF1': 0.34901, 'fit_s': 0.1, 'd': 1568}
+{'tag': 'L_ham10000_s2', 'readout': 'ridge_bits', 'param': 100, 'val_acc': 0.7225, 'test_acc': 0.7007, 'test_macroF1': 0.28501, 'fit_s': 1.0, 'd': 4704}
+{'tag': 'L_ham10000_s2', 'readout': 'logreg_bits', 'param': 0.01, 'val_acc': 0.7375, 'test_acc': 0.72873, 'test_macroF1': 0.39644, 'fit_s': 8.9, 'd': 4704}
+/data/harelsh/rvftm/venv/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:216: LinAlgWarning: Ill-conditioned matrix (rcond=9.27218e-09): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+{'tag': 'L_ham10000_s2', 'readout': 'ridge_states', 'param': 0.01, 'val_acc': 0.695, 'test_acc': 0.67167, 'test_macroF1': 0.33709, 'fit_s': 0.2, 'd': 1568, 'converged': 1}
+{'tag': 'L_ham10000_s2', 'readout': 'logreg_bits', 'param': 0.001, 'val_acc': 0.7375, 'test_acc': 0.71972, 'test_macroF1': 0.26437, 'fit_s': 10.2, 'd': 4704, 'converged': 1}

@@ -1,0 +1,1 @@
+{'tag': 'F100_pets_res_s2', 'cfg': 'c100', 'seed': 2, 'epochs': 100, 'wall_s': 55.9, 'best_val': '0.15567', 'epoch': '50', 'test_at_best_val': '0.12729', 'literals': '99792', 'train_s_to_epoch': '38.62', 'best_test_any_epoch': '0.13812', 'd': '4704'}
