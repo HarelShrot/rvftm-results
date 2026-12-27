@@ -1,0 +1,1 @@
+{'tag': 'F100r2_carbon_q8_s1', 'cfg': 'c100', 'seed': 1, 'epochs': 100, 'wall_s': 28.2, 'best_val': '0.56667', 'epoch': '48', 'test_at_best_val': '0.57000', 'literals': '8034', 'train_s_to_epoch': '14.91', 'best_test_any_epoch': '0.59000', 'd': '4704'}

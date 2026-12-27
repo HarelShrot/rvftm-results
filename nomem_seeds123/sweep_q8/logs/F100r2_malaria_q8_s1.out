@@ -1,0 +1,1 @@
+{'tag': 'F100r2_malaria_q8_s1', 'cfg': 'c100', 'seed': 1, 'epochs': 100, 'wall_s': 255.7, 'best_val': '0.84347', 'epoch': '60', 'test_at_best_val': '0.82856', 'literals': '4821', 'train_s_to_epoch': '147.37', 'best_test_any_epoch': '0.83944', 'd': '4704'}

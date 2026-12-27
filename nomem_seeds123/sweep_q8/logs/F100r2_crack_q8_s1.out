@@ -1,0 +1,1 @@
+{'tag': 'F100r2_crack_q8_s1', 'cfg': 'c100', 'seed': 1, 'epochs': 100, 'wall_s': 92.2, 'best_val': '0.98438', 'epoch': '73', 'test_at_best_val': '0.98088', 'literals': '6191', 'train_s_to_epoch': '55.18', 'best_test_any_epoch': '0.98213', 'd': '4704'}

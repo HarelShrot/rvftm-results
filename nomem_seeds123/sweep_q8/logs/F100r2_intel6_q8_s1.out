@@ -1,0 +1,1 @@
+{'tag': 'F100r2_intel6_q8_s1', 'cfg': 'c100', 'seed': 1, 'epochs': 100, 'wall_s': 251.6, 'best_val': '0.68852', 'epoch': '82', 'test_at_best_val': '0.66933', 'literals': '16113', 'train_s_to_epoch': '201.59', 'best_test_any_epoch': '0.68800', 'd': '4704'}

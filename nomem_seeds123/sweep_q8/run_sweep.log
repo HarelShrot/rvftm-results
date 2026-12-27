@@ -1,0 +1,7 @@
+nohup: ignoring input
+4 CPU jobs, 0 GPU jobs, 100 epochs
+OK   S100_fmnist_res_c20_s1 104 s
+OK   S100_fmnist_hyb_c20_s1 161 s
+OK   S100_fmnist_hyb_c512_s1 1086 s
+OK   S100_fmnist_res_c512_s1 1996 s
+ALL_DONE

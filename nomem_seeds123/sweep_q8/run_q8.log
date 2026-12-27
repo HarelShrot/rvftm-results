@@ -1,0 +1,23 @@
+nohup: ignoring input
+20 CPU jobs, 0 GPU jobs, 100 epochs
+OK   F100r2_pets_q8_s1 519 s
+OK   F100r2_animals6_q8_s1 592 s
+OK   F100r2_crack_q8_s1 594 s
+OK   F100r2_intel6_q8_s1 600 s
+OK   F100r2_malaria_q8_s1 606 s
+OK   F100r2_facemask_q8_s1 61 s
+OK   F100r2_pavements_q8_s1 146 s
+OK   F100r2_signdigits_q8_s1 70 s
+OK   F100r2_brainmri_q8_s1 110 s
+OK   F100r2_carbon_q8_s1 48 s
+OK   F100r2_mtile_q8_s1 48 s
+OK   F100r2_ham10000_q8_s1 119 s
+OK   F100r2_weather_q8_s1 41 s
+OK   F100r2_eurosat_q8_s1 747 s
+OK   F100r2_gtsrb_q8_s1 922 s
+OK   F100r2_fmnist_q8_s1 1087 s
+OK   F100r2_plantvillage_q8_s1 1370 s
+OK   F100r2_fer2013_q8_s1 1464 s
+OK   F100r2_cub200_q8_s1 2756 s
+OK   F100r2_fruits360_q8_s1 9120 s
+ALL_DONE

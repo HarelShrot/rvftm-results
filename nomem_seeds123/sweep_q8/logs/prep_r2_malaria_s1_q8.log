@@ -1,0 +1,1 @@
+{'ds': 'malaria', 'variant': 'q8', 'seed': 1, 'rho': 0.0, 'leak': 1.0, 'reservoir_s': 285.5643458366394, 'W_in': 2400, 'W_nnz': 0, 'b': 32}

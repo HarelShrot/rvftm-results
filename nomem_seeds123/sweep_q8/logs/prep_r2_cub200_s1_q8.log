@@ -1,0 +1,1 @@
+{'ds': 'cub200', 'variant': 'q8', 'seed': 1, 'rho': 0.0, 'leak': 1.0, 'reservoir_s': 254.0203173160553, 'W_in': 2400, 'W_nnz': 0, 'b': 32}
